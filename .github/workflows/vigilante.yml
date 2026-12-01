@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests playwright && playwright install --with-deps chromium
-      - run: python vigilante_afpa.py
+      - run: python vigilante_afpa.py --test
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Guardar estado si cambió
